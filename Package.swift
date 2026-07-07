@@ -37,13 +37,13 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "CrashSight",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityCrashSight/4.3.3.138-dev-1474873/CrashSight.xcframework.zip",
-            checksum: "3a44fa6ab91ce225d4de652a11ca8dfb62ab7898bb457712f67d5dfcb713a35a"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityCrashSight/2.0.2-dev-1480341/CrashSight.xcframework.zip",
+            checksum: "f57546d143f7da1085a139f10b46c734a7712a3db6e002d66d3677cac85837de"
         ),
         .binaryTarget(
             name: "UnityCrashSight",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityCrashSight/4.3.3.138-dev-1474873/UnityCrashSight.xcframework.zip",
-            checksum: "6ccfe6bb0bb82d8c19d40c25e3689901f63f4acf86f52eb63e6fe1b822343504"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityCrashSight/2.0.2-dev-1480341/UnityCrashSight.xcframework.zip",
+            checksum: "9e804052b7bc8bb74834ea58d1dad62a006a9572f74b5f6f23bcf7a3e4dd5cdf"
         )
     ]
 )
