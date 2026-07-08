@@ -11,7 +11,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/onesdkspm/UnityBridge.git", from: "2.0.0"),
+        .package(url: "https://github.com/onesdkspm/UnityBridge.git", from: "2.0.3"),
     ],
     targets: [
         // ========== Wrapper Target（统一管理系统依赖）==========
@@ -37,13 +37,13 @@ let package = Package(
         // ========== Binary Frameworks ==========
         .binaryTarget(
             name: "CrashSight",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityCrashSight/2.0.2-dev-1481115/CrashSight.xcframework.zip",
-            checksum: "1a65ab4abc9271b4d8678825833642247be2886b5351f383187a74fe097c51b1"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityCrashSight/2.0.3-dev-1481416/CrashSight.xcframework.zip",
+            checksum: "4df49ab1009fe22094ffd08518e34cab61e9d744d7fb620df0a656227a98b7f1"
         ),
         .binaryTarget(
             name: "UnityCrashSight",
-            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityCrashSight/2.0.2-dev-1481115/UnityCrashSight.xcframework.zip",
-            checksum: "675ff385d20031674a88db0bf9e79498028a546721a10062b88594fa7ac5164f"
+            url: "https://yw-depot-nexus.100bt.com/repository/onesdk-ios-trunk/spm/UnityCrashSight/2.0.3-dev-1481416/UnityCrashSight.xcframework.zip",
+            checksum: "fa19cd7972d80aaaa78f55dcec000a8129559f2d645d11604a4deeccd630d70f"
         )
     ]
 )
